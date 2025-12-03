@@ -33,6 +33,11 @@ yarn-error.*
 # local env files
 .env*.local
 
+# environment files
+.env
+.env.production
+.env.staging
+
 # typescript
 *.tsbuildinfo
 
